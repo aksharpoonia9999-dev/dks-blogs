@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-custom-green: #19ae1a;
+  --color-light-green: #e8f7e8;
+  --color-rich-black: #111111;
+  --color-soft-black: rgba(17, 17, 17, 0.2);
+  --color-light-green: #b7f5d5;
+  --color-dark-gray: #555555;
+  --color-custom-white: #ffffff;
+
+  --leading-120: 1.2;
+  --leading-160: 1.6;
+
+  --shadow-blogcard: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+@theme inline {
+  --font-poppins: var(--font-poppins-next), sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #111111;
+}
