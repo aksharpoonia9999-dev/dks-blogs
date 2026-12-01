@@ -9,7 +9,7 @@ const poppins = Poppins({
 
 export const metadata = {
   title: "Upholstery Tips, Care & Inspiration",
-  description: "Fabric guides, care tips and inspiration for your sofa.",
+  description: "Dks Upholstery blogs page.",
 };
 
 export default function RootLayout({ children }) {
